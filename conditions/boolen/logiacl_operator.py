@@ -14,4 +14,10 @@ power_save_mode = True
 can_stream = wifi_connected or (not power_save_mode and bettery_level > 50)
 
 print(can_stream)
+
+title = "Python"
+lug = title
+print(lug is title)
+
+print("my age is " +str(23))
   
