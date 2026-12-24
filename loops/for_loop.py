@@ -7,7 +7,15 @@ for fruit in fruits:
 
 # looping a specific number of times using range()
 
-use_number = int(input('Enter number'))
 
-for i in range(use_number):
-    print(i)
+print("\n  ==================== multiplication table ===============")
+print("  Make your own Multiplication table  \n ")
+
+multipl_of = int(input("Enter your Multiplication number "))
+multiplication_range = int(input("Enter Multiplication  range "))
+
+
+for i in range(1, (multiplication_range + 1)):
+    print(f"{multipl_of} * {i} = {multipl_of * (i)}")
+
+
