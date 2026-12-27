@@ -28,3 +28,10 @@ else:
     print("nope ")
 
 
+my_list.sort() # sorting the list 
+print(f"sorted list : \n {my_list}")
+
+# reverse the list
+
+my_list.reverse()
+print(f"The reversed list : \n {my_list}")
